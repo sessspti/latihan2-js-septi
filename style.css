@@ -1,0 +1,64 @@
+.body{
+    background: radial-gradient(circle at top left, #b8d8f9, #d7e7ff, #f1f5ff);
+}
+
+.judul {
+    text-align: center;
+}
+
+#itemForm{
+    background-color: rgb(131,162,212);
+    padding: 30px;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.7);
+    width: 50%;
+    margin: auto;
+}
+
+#itemInput{
+    width: 85%;
+    padding: 10px;
+    border-color: rgb(139, 171, 222);
+    font-size: 25px;
+}
+
+
+
+button {
+    background-color: rgb(180,206,237);
+    color: white;
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 150px;
+    font-size: 25px;
+}
+
+button:hover {
+    background-color: skyblue;
+}
+
+#errorMessage {
+    display: block;
+    margin-bottom: 5px;
+    color: red;
+    font-size: 20px;
+}
+
+#daftar{
+    list-style: none;
+    margin: 10px;
+    color: rgb(0, 0, 0);
+}
+
+input.invalid {
+  border: 2px solid red;
+  background-color: #ffecec;
+}
+
+/* Saat input valid */
+input.valid {
+  border: 2px solid green;
+  background-color: #eaffea;
+}
